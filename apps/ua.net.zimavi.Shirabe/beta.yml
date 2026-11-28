@@ -23,8 +23,8 @@ modules:
     # scripts/bump.sh rewrites VERSION, RELEASE_DATE, url and sha256.
     build-options:
       env:
-        VERSION: '0.2.0'
-        RELEASE_DATE: '2026-11-27'
+        VERSION: '0.3.0-beta.1'
+        RELEASE_DATE: '2026-11-28'
     build-commands:
       - mkdir -p /app/shirabe /app/bin
       - cp -a release/. /app/shirabe/
@@ -36,8 +36,8 @@ modules:
       - install -Dm644 ua.net.zimavi.Shirabe.metainfo.xml -t /app/share/metainfo
     sources:
       - type: archive
-        url: https://github.com/zimavi/Shirabe.Client/releases/download/v0.2.0/Shirabe-0.2.0-linux-x64.tar.gz
-        sha256: 83100e85d255fb5b0d77aed2a90c060d5be080b66feec254102757a3b53487f4
+        url: https://github.com/zimavi/Shirabe.Client/releases/download/v0.3.0-beta.1/Shirabe-0.3.0-beta.1-linux-x64.tar.gz
+        sha256: 4c754c51b442fd82ee1fadb1043cd82c697ca41cac2ebc5cc84e1a6519f83546
         dest: release
       - type: file
         path: ua.net.zimavi.Shirabe.desktop
